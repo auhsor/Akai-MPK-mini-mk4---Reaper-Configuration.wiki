@@ -1,3 +1,5 @@
+I don't know how this page work. I hope others can edit to fix my mistakes.
+
 # Set up:
 Install all the drivers. 
 Once installed the input device list will look like this:
