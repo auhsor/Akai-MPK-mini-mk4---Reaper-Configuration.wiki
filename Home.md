@@ -37,3 +37,4 @@ I think these will only map properly to Actions with a MIDI CC description. I th
 For this you will need to switch from DAW mode to Plugin mode.
 
 * Just press the PLUGIN/DAW button on the MPK.
+*NOTE* this will also simultaneously control think ins the DAW - not what we want
