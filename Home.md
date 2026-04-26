@@ -1,6 +1,7 @@
 # Set up:
 Install all the drivers. 
 Once installed the input device list will look like this:
+
 <img width="180" height="140" alt="image" src="https://github.com/user-attachments/assets/96aaeecc-3d62-41f0-8530-7e8e90625276" />
 
 The Output devices will look like this:
